@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frutería</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===================== HEADER / NAV ===================== -->
+  <nav class="topbar">
+    <div class="brand">Frutería</div>
+    <div id="alumnoNombre" class="alumno">—</div>
+    <input id="filtro" class="search" type="text" placeholder="Buscar..." />
+    <div id="carritoBadge" class="cart-badge">Carrito: 0 productos</div>
+  </nav>
+
+  <main class="container">
+    <!-- ===================== TÍTULO + BOTONES ORDEN ===================== -->
+    <header class="productos-header">
+      <h2>Nuestras frutas</h2>
+      <div class="orden-buttons">
+        <button id="ordenNombre" class="btn sort">Ordenar por nombre</button>
+        <button id="ordenPrecio" class="btn sort">Ordenar por precio</button>
+      </div>
+    </header>
+
+    <!-- ===================== PRODUCTOS ===================== -->
+    <section id="gridProductos" class="grid"></section>
+
+    <!-- ===================== CARRITO ===================== -->
+    <section class="carrito">
+      <h3>Carrito</h3>
+      <ul id="listaCarrito" class="lista-carrito"></ul>
+      <div class="carrito-actions">
+        <button id="vaciarCarrito" class="btn danger">Vaciar Carrito</button>
+        <p id="totalCarrito" class="total">Total: $0</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
